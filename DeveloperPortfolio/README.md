@@ -2,9 +2,9 @@
 
 Beginner Developer Ecosystem Portfolio showing the skills I learned this semester.
 
-**Author:** YOUR NAME | **University:** K.R. Mangalam University
-**GitHub:** https://github.com/YOUR-USERNAME | **LinkedIn:** https://www.linkedin.com/in/YOUR-ID
-**Live site:** https://YOUR-USERNAME.github.io/DeveloperPortfolio
+**Author:** Aayush Aggarwal  | **University:** K.R. Mangalam University
+**GitHub:** https://github.com/Aayush-Aggarwal18 | **LinkedIn:** https://www.linkedin.com/in/ayush-aggarwal-447847432
+**Live site:** https://Aayush-Aggarwal18.github.io/DeveloperPortfolio
 
 ## Sections
 

@@ -1,1 +1,78 @@
 (Replace this file by running the four commands from the assignment and redirecting their output into it.)
+total 236
+drwx------ 27 kali kali  4096 Dec  6 14:16 .
+drwxr-xr-x  3 root root  4096 Oct  9 13:41 ..
+-rw-r--r--  1 kali kali   220 Oct  9 13:41 .bash_logout
+-rw-r--r--  1 kali kali  5578 Oct  9 13:41 .bashrc
+-rw-r--r--  1 kali kali  3526 Oct  9 13:41 .bashrc.original
+drwx------ 12 kali kali  4096 Dec  5 11:54 .BurpSuite
+drwxrwxr-x 11 kali kali  4096 Dec  5 11:41 .cache
+drwxr-xr-x 16 kali kali  4096 Dec  6 14:15 .config
+drwxrwxr-x  2 kali kali  4096 Nov 21 09:46 cse
+drwxrwxr-x  3 kali kali  4096 Nov 21 09:47 csecyber_lab
+drwxrwxr-x  3 kali kali  4096 Nov 21 09:46 cyber_lab
+drwxr-xr-x  2 kali kali  4096 Dec  6 14:15 Desktop
+drwxrwxr-x  4 kali kali  4096 Dec  6 14:18 Developer-Portfolio
+drwxr-xr-x  7 kali kali  4096 Dec  6 13:55 DeveloperPortfolio
+-rw-r--r--  1 kali kali    35 Nov 21 08:52 .dmrc
+drwxr-xr-x  2 kali kali  4096 Nov 21 08:52 Documents
+drwxr-xr-x  2 kali kali  4096 Dec  6 14:15 Downloads
+-rw-r--r--  1 kali kali 11759 Oct  9 13:41 .face
+lrwxrwxrwx  1 kali root     5 Oct  9 13:41 .face.icon -> .face
+-rw-rw-r--  1 kali kali    91 Dec  6 14:08 .gitconfig
+drwx------  3 kali kali  4096 Nov 21 08:52 .gnupg
+-rw-------  1 kali kali     0 Nov 21 08:52 .ICEauthority
+drwxr-xr-x  4 kali kali  4096 Dec  5 11:40 .java
+drwxrwxr-x  2 kali kali  4096 Nov 21 09:46 lab_repo
+drwxrwxr-x  2 kali kali  4096 Nov 21 09:46 linux
+drwxr-xr-x  5 kali kali  4096 Nov 21 08:52 .local
+drwxr-xr-x  2 kali kali  4096 Nov 21 08:52 Music
+drwxrwxr-x  3 kali kali  4096 Nov 21 12:24 .npm
+drwxr-xr-x  2 kali kali  4096 Nov 21 08:52 Pictures
+drwx------  4 kali kali  4096 Nov 21 12:44 .postman
+-rw-r--r--  1 kali kali   807 Oct  9 13:41 .profile
+drwxr-xr-x  2 kali kali  4096 Nov 21 08:52 Projects
+drwxr-xr-x  2 kali kali  4096 Nov 21 08:52 Public
+drwx------  3 kali kali  4096 Nov 21 08:52 .ssh
+-rw-r--r--  1 kali kali     0 Nov 21 08:57 .sudo_as_admin_successful
+drwxr-xr-x  2 kali kali  4096 Nov 21 08:52 Templates
+-rw-r-----  1 kali kali     5 Dec  6 14:04 .vboxclient-clipboard-tty7-control.pid
+-rw-r-----  1 kali kali     5 Dec  6 14:04 .vboxclient-clipboard-tty7-service.pid
+-rw-r-----  1 kali kali     5 Dec  6 14:04 .vboxclient-draganddrop-tty7-control.pid
+-rw-r-----  1 kali kali     5 Dec  6 14:04 .vboxclient-draganddrop-tty7-service.pid
+-rw-r-----  1 kali kali     5 Dec  6 14:04 .vboxclient-hostversion-tty7-control.pid
+-rw-r-----  1 kali kali     5 Dec  6 14:04 .vboxclient-seamless-tty7-control.pid
+-rw-r-----  1 kali kali     5 Dec  6 14:04 .vboxclient-seamless-tty7-service.pid
+-rw-r-----  1 kali kali     5 Dec  6 14:04 .vboxclient-vmsvga-session-tty7-control.pid
+-rw-r-----  1 kali kali     5 Dec  6 14:04 .vboxclient-vmsvga-session-tty7-service.pid
+drwxr-xr-x  2 kali kali  4096 Nov 21 08:52 Videos
+-rw-------  1 kali kali    49 Dec  6 14:04 .Xauthority
+-rw-------  1 kali kali  4445 Dec  6 14:26 .xsession-errors
+-rw-------  1 kali kali  6726 Dec  5 11:51 .xsession-errors.old
+-rw-r--r--  1 kali kali   336 Oct  9 13:41 .zprofile
+-rw-r--r--  1 kali kali   336 Nov 21 11:02 .zprofile.dpkg-new
+-rw-------  1 kali kali     0 Nov 21 08:56 .zsh_history
+-rw-r--r--  1 kali kali 10882 Oct  9 13:41 .zshrc
+-rw-r--r--  1 kali kali 10882 Nov 21 11:02 .zshrc.dpkg-new
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  27576 16904 ?        Ss   14:04   0:01 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    14:04   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    14:04   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   14:04   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   14:04   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   14:04   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   14:04   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   14:04   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   14:04   0:00 [kworker/0:0H-kblockd]
+Filesystem      Size  Used Avail Use% Mounted on
+udev            6.2G     0  6.2G   0% /dev
+tmpfs           1.3G 1000K  1.3G   1% /run
+/dev/sda1        79G   22G   54G  29% /
+tmpfs           6.2G  4.0K  6.2G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           6.2G  412K  6.2G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.3G  108K  1.3G   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:            12Gi       1.2Gi        10Gi        29Mi       1.1Gi        11Gi
+Swap:          953Mi          0B       953Mi

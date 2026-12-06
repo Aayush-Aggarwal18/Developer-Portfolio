@@ -4,13 +4,14 @@ Commands used: `lscpu`, `free -h`, `lsblk`, `uname -a`. Replace every blank with
 
 | Component | Specification |
 |---|---|
-| CPU Model Name | |
-| CPU Cores | |
-| Total RAM | |
-| Available RAM | |
-| Primary Storage (size and type: SSD / HDD) | |
-| Operating System | |
-| Kernel Version | |
+| CPU Model Name |AMD Ryzen 7 7735HS with Radeon Graphics  |
+| CPU Cores |16 |
+| Total RAM |32 |
+| Available RAM |30 |
+| Primary Storage (size and type:) |SSD 512gb |
+| Operating System |WINDOS/LINUX |
+| Kernel Version |Linux kali 7.2.15+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 7.2.15-1kali1 (2026-11-03) x86_64 GNU/Linux
+|
 
 ## Binary Number Representation
 
@@ -39,4 +40,5 @@ Read the remainders from bottom to top: **75 = 1001011** (binary).
 
 ### Why binary?
 
-_Write one sentence in your own words._
+Ans- Computers use binary because their electronic circuits have only two reliable states, on (1) and off (0), which makes binary simple, fast and less error-prone to implement in hardware
+

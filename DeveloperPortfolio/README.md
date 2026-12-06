@@ -18,8 +18,10 @@ Beginner Developer Ecosystem Portfolio showing the skills I learned this semeste
 ## Screenshots
 
 ![Backup demo](Screenshots/backup_demo.png)
-![GitHub profile](Screenshots/github_profile.png)
-![LinkedIn profile](Screenshots/linkedin_profile.png)
+![GitHub profile](<img width="1916" height="1077" alt="Screenshot 2026-12-04 102327" src="https://github.com/user-attachments/assets/27b7e701-4b32-4cb4-82cf-8c93abe888ce" />
+)
+![LinkedIn profile](<img width="1917" height="1078" alt="Screenshot 2026-12-04 102520" src="https://github.com/user-attachments/assets/3cb0cda7-a978-4667-8349-03ff0f92ac36" />
+)
 
 ## How to run the scripts
 

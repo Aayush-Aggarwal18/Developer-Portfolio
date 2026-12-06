@@ -1,2 +1,32 @@
-# Developer-Portfolio
-Its a capstone project 
+# DeveloperPortfolio
+
+Beginner Developer Ecosystem Portfolio showing the skills I learned this semester.
+
+**Author:** Aayush Aggarwal  | **University:** K.R. Mangalam University
+**GitHub:** https://github.com/Aayush-Aggarwal18 | **LinkedIn:** https://www.linkedin.com/in/ayush-aggarwal-447847432
+**Live site:** https://Aayush-Aggarwal18.github.io/DeveloperPortfolio
+
+## Sections
+
+| Folder | Question | What it contains |
+|---|---|---|
+| [Linux](Linux) | Q1 | System profile, binary conversion, command outputs |
+| [ShellScripts](ShellScripts) | Q2 | `sysinfo.sh` and `backup.sh` |
+| [API](API) | Q3 | GitHub and JSONPlaceholder API responses, API summary |
+| [Portfolio](Portfolio) | Q4 | Resume, learning roadmap |
+
+## Screenshots
+
+![Backup demo](Screenshots/backup_demo.png)
+![GitHub profile](<img width="1916" height="1077" alt="Screenshot 2026-12-04 102327" src="https://github.com/user-attachments/assets/27b7e701-4b32-4cb4-82cf-8c93abe888ce" />
+)
+![LinkedIn profile](<img width="1917" height="1078" alt="Screenshot 2026-12-04 102520" src="https://github.com/user-attachments/assets/3cb0cda7-a978-4667-8349-03ff0f92ac36" />
+)
+
+## How to run the scripts
+
+```bash
+chmod +x ShellScripts/*.sh
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh ~/DeveloperPortfolio
+```
